@@ -1694,8 +1694,36 @@
       "mes": "Noviembre",
       "anio": 2026,
       "first_seen": "2026-11-27T17:47:50.188125-04:00"
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/ganadores-santander-arena-rock-uruguayo-llega-a-santander-arena-05-12": {
+      "titulo": "Ganadores Santander Arena \"Rock uruguayo llega a Santander Arena\" 05/12",
+      "tipo": "ganadores",
+      "mes": "Diciembre",
+      "anio": 2026,
+      "first_seen": "2026-11-30T23:30:51.911892-04:00"
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/ganadores-santander-arena-las-japonesas-que-mezclaron-kawaii-y-heavy-metal-03-12": {
+      "titulo": "Ganadores Santander Arena \"Las japonesas que mezclaron kawaii y heavy metal\" 03/12",
+      "tipo": "ganadores",
+      "mes": "Diciembre",
+      "anio": 2026,
+      "first_seen": "2026-11-30T23:30:51.911892-04:00"
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/ganadores-dg-medios-giant-rocks-03-12": {
+      "titulo": "Ganadores DG Medios “Giant Rocks” 03/12",
+      "tipo": "ganadores",
+      "mes": "Diciembre",
+      "anio": 2026,
+      "first_seen": "2026-11-30T23:30:51.911892-04:00"
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/ganadores-santander-arena-una-noche-de-reggaeton-old-school-en-santander-arena-04-12": {
+      "titulo": "Ganadores Santander Arena \"Una noche de reggaetón old school en Santander Arena\" 04/12",
+      "tipo": "ganadores",
+      "mes": "Noviembre",
+      "anio": 2026,
+      "first_seen": "2026-11-30T23:30:51.911892-04:00"
     }
   },
-  "last_check": "2026-11-29T17:07:59.369571-04:00",
+  "last_check": "2026-11-30T23:30:51.911892-04:00",
   "total": 99
 }
