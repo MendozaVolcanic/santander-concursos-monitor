@@ -1722,8 +1722,54 @@
       "mes": "Noviembre",
       "anio": 2026,
       "first_seen": "2026-11-30T23:30:51.911892-04:00"
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/llamado-ganadores-smusic-ccd-noche-de-trap-puertorriqueno": {
+      "titulo": "Llamado: Ganadores Smusic - CCD “Noche de trap Puertorriqueño\"",
+      "tipo": "ganadores",
+      "mes": "Diciembre",
+      "anio": 2026,
+      "first_seen": "2026-12-02T07:32:06.889756-04:00"
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/ganadores-santander-arena-la-referente-chilena-del-electropop-12-12": {
+      "titulo": "Ganadores Santander Arena \"La referente chilena del electropop\" 12/12",
+      "tipo": "ganadores",
+      "mes": "Diciembre",
+      "anio": 2026,
+      "first_seen": "2026-12-02T07:32:06.889756-04:00"
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/ganadores-santander-arena-noche-de-trap-puertorriqueno-07-12": {
+      "titulo": "Ganadores Santander Arena \"Noche de trap Puertorriqueño\" 07/12",
+      "tipo": "ganadores",
+      "mes": "Diciembre",
+      "anio": 2026,
+      "first_seen": "2026-12-02T07:32:06.889756-04:00"
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/ganadores-santander-arena-noche-de-trap-puertorriqueno-06-12": {
+      "titulo": "Ganadores Santander Arena \"Noche de trap Puertorriqueño\" 06/12",
+      "tipo": "ganadores",
+      "mes": "Diciembre",
+      "anio": 2026,
+      "first_seen": "2026-12-02T07:32:06.889756-04:00"
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/ganadores-smusic-ccd-rock-uruguayo-llega-a-santander-arena": {
+      "titulo": "Ganadores Smusic - CCD “Rock uruguayo llega a Santander Arena\" Diciembre 2026. Ver ganadores",
+      "tipo": "bases",
+      "mes": null,
+      "anio": null,
+      "first_seen": "2026-12-02T07:32:06.889756-04:00",
+      "vigencia": null,
+      "requisitos": null
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/ganadores-smusic-ccd-noche-de-trap-puertorriqueno": {
+      "titulo": "Ganadores Smusic - CCD “Noche de trap Puertorriqueño\" Diciembre 2026. Ver ganadores",
+      "tipo": "bases",
+      "mes": null,
+      "anio": null,
+      "first_seen": "2026-12-02T07:32:06.889756-04:00",
+      "vigencia": null,
+      "requisitos": null
     }
   },
-  "last_check": "2026-11-30T23:30:51.911892-04:00",
+  "last_check": "2026-12-02T07:32:06.889756-04:00",
   "total": 99
 }
