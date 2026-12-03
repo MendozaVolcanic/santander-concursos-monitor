@@ -1768,8 +1768,40 @@
       "first_seen": "2026-12-02T07:32:06.889756-04:00",
       "vigencia": null,
       "requisitos": null
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/detalles/ganadores-santander-arena-una-noche-de-reggaeton-en-santander-arena-13-12": {
+      "titulo": "Ganadores Santander Arena \"Una noche de reggaetón en Santander Arena\" 13/12",
+      "tipo": "ganadores",
+      "mes": "Diciembre",
+      "anio": 2026,
+      "first_seen": "2026-12-03T11:34:30.304525-04:00"
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/detalles/ganadores-gorillaz-04-12": {
+      "titulo": "Ganadores Gorillaz 04/12",
+      "tipo": "ganadores",
+      "mes": "Diciembre",
+      "anio": 2026,
+      "first_seen": "2026-12-03T11:34:30.304525-04:00"
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/ganadores-smusic-ccd-noche-de-reggaeton-chileno": {
+      "titulo": "Ganadores Smusic - CCD “Noche de reggaetón chileno\" Diciembre 2026. Ver ganadores",
+      "tipo": "bases",
+      "mes": null,
+      "anio": null,
+      "first_seen": "2026-12-03T11:34:30.304525-04:00",
+      "vigencia": null,
+      "requisitos": null
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/ganadores-smusic-ccd-las-japonesas-que-mezclaron-kawaii-y-heavy-metal": {
+      "titulo": "Ganadores Smusic - CCD “Las japonesas que mezclaron kawaii y heavy metal\" Diciembre 2026. Ver ganadores",
+      "tipo": "bases",
+      "mes": null,
+      "anio": null,
+      "first_seen": "2026-12-03T11:34:30.304525-04:00",
+      "vigencia": null,
+      "requisitos": null
     }
   },
-  "last_check": "2026-12-02T07:32:06.889756-04:00",
+  "last_check": "2026-12-03T11:34:30.304525-04:00",
   "total": 99
 }
