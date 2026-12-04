@@ -1800,8 +1800,44 @@
       "first_seen": "2026-12-03T11:34:30.304525-04:00",
       "vigencia": null,
       "requisitos": null
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/sorteo-verano-de-combustible-o-millas": {
+      "titulo": "SORTEO VERANO DE COMBUSTIBLE O MILLAS",
+      "tipo": "bases",
+      "mes": "Diciembre",
+      "anio": 2026,
+      "first_seen": "2026-12-04T17:20:44.525302-04:00",
+      "vigencia": null,
+      "requisitos": null
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/bases-sorteo-tickets-festigame-mastercard": {
+      "titulo": "Bases sorteo tickets Festigame - Mastercard",
+      "tipo": "bases",
+      "mes": "Diciembre",
+      "anio": 2026,
+      "first_seen": "2026-12-04T17:20:44.525302-04:00",
+      "vigencia": "Vigencia y disponibilidad: La promoción estará vigente entre el día 16 de noviembre de 2026 y el día 4 de diciembre de 2026, ambas fechas inclusive (en adelante el “Período de Vigencia”).",
+      "requisitos": "Participantes que acumulen la mayor cantidad de opciones de ganar durante el Período de Vigencia, de conformidad con la mecánica y demás condiciones establecidas en estas Bases. • “Premio Ilusión”: Una (1) consola PlayStation 5, que será sorteada entre los Participantes que cumplan con los requisitos y la mecánica de participación establecidos en estas Bases. • “Compra Válida”: Toda compra por un "
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/detalles/ganadores-santander-arena-noche-de-pop-cebolla-chileno-12-12": {
+      "titulo": "Ganadores Santander Arena \"Noche de pop cebolla chileno\" 12/12 Ver ganadores",
+      "tipo": "bases",
+      "mes": null,
+      "anio": null,
+      "first_seen": "2026-12-04T17:20:44.525302-04:00",
+      "vigencia": null,
+      "requisitos": null
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/ganadores-smusic-ccd-la-gran-fiesta-de-los-ritmos-del-caribe": {
+      "titulo": "Ganadores Smusic - CCD “La gran fiesta de los ritmos del Caribe\" Diciembre 2026. Ver ganadores",
+      "tipo": "bases",
+      "mes": null,
+      "anio": null,
+      "first_seen": "2026-12-04T17:20:44.525302-04:00",
+      "vigencia": null,
+      "requisitos": null
     }
   },
-  "last_check": "2026-12-03T11:34:30.304525-04:00",
+  "last_check": "2026-12-04T17:20:44.525302-04:00",
   "total": 99
 }
