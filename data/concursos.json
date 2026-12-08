@@ -1836,8 +1836,24 @@
       "first_seen": "2026-12-04T17:20:44.525302-04:00",
       "vigencia": null,
       "requisitos": null
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/ganadores-smusic-ccd-noche-del-trap-chileno": {
+      "titulo": "Ganadores Smusic - CCD “Noche del trap chileno\"",
+      "tipo": "ganadores",
+      "mes": "Diciembre",
+      "anio": 2026,
+      "first_seen": "2026-12-07T22:45:37.512502-04:00"
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/bases-concurso-libro-un-emprendimiento-para-cada-dia-rrss": {
+      "titulo": "Bases Concurso Libro “Un emprendimiento para cada día\" RRSS",
+      "tipo": "bases",
+      "mes": "Diciembre",
+      "anio": 2026,
+      "first_seen": "2026-12-07T22:45:37.512502-04:00",
+      "vigencia": null,
+      "requisitos": null
     }
   },
-  "last_check": "2026-12-06T17:03:59.762131-04:00",
+  "last_check": "2026-12-07T22:45:37.512502-04:00",
   "total": 99
 }
