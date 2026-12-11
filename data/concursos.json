@@ -1852,8 +1852,26 @@
       "first_seen": "2026-12-07T22:45:37.512502-04:00",
       "vigencia": null,
       "requisitos": null
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/bases-cupones-y-arcade-festigame": {
+      "titulo": "Bases Cupones y Arcade - Festigame",
+      "tipo": "bases",
+      "mes": "Diciembre",
+      "anio": 2026,
+      "first_seen": "2026-12-11T02:22:23.082364-04:00",
+      "vigencia": null,
+      "requisitos": null
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/detalles/ganadores-santander-arena-una-noche-de-reggaeton-en-santander-arena-14-12": {
+      "titulo": "Ganadores Santander Arena \"Una noche de reggaetón en Santander Arena\" 14/12 Ver ganadores",
+      "tipo": "bases",
+      "mes": null,
+      "anio": null,
+      "first_seen": "2026-12-11T02:22:23.082364-04:00",
+      "vigencia": null,
+      "requisitos": null
     }
   },
-  "last_check": "2026-12-09T23:54:17.670500-04:00",
+  "last_check": "2026-12-11T02:22:23.082364-04:00",
   "total": 99
 }
