@@ -1921,8 +1921,15 @@
       "mes": "Diciembre",
       "anio": 2026,
       "first_seen": "2026-12-18T13:58:10.984254-04:00"
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/ganadores-concurso-activa-tu-ahorro-automatico": {
+      "titulo": "Ganadores Concurso Activa tu Ahorro Automático",
+      "tipo": "ganadores",
+      "mes": "Noviembre",
+      "anio": 2026,
+      "first_seen": "2026-12-29T16:36:25.537510-04:00"
     }
   },
-  "last_check": "2026-12-28T19:10:59.782541-04:00",
+  "last_check": "2026-12-29T16:36:25.537510-04:00",
   "total": 99
 }
