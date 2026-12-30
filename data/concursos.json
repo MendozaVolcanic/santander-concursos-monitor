@@ -1928,8 +1928,17 @@
       "mes": "Noviembre",
       "anio": 2026,
       "first_seen": "2026-12-29T16:36:25.537510-04:00"
+    },
+    "https://banco.santander.cl/informacion/resultados-de-concursos/archivos/bases-concurso-rrss-cabala-de-ano-nuevo-100-000-millas-latam-pass": {
+      "titulo": "Bases Concurso RRSS “Cábala de Año Nuevo: 100.000 millas LATAM Pass”",
+      "tipo": "bases",
+      "mes": "Diciembre",
+      "anio": 2026,
+      "first_seen": "2026-12-30T16:01:15.368699-04:00",
+      "vigencia": "ANEXO N° 1 CONCURSO “CÁBALA DE AÑO NUEVO: 100.000 MILLAS LATAM PASS” PRIMERO: Vigencia y premio Vigencia de participación: 1 de enero de 2027, desde las 00:01 hasta las 23:59 horas, horario de Chile continental.",
+      "requisitos": "A quiénes se dirige el Concurso Podrán participar quienes cumplan copulativamente los siguientes requisitos: • Ser persona natural, mayor de 18 años, residente en Chile y contar con cédula de identidad vigente. • Ser titular de una Tarjeta de Crédito Santander LATAM Pass vigente y contar con una cuenta LATAM Pass activa a su nombre. • Cumplir íntegramente la mecánica de participación prevista en l"
     }
   },
-  "last_check": "2026-12-29T16:36:25.537510-04:00",
+  "last_check": "2026-12-30T16:01:15.368699-04:00",
   "total": 99
 }
